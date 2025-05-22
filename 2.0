@@ -1,0 +1,10 @@
+Requirement already satisfied: pydantic in c:\users\vigne\appdata\local\packages\pythonsoftwarefoundation.python.3.8_qbz5n2kfra8p0\localcache\local-packages\python38\site-packages (1.10.9)
+Collecting urllib3~=2.0
+  Using cached urllib3-2.2.3-py3-none-any.whl.metadata (6.5 kB)
+Requirement already satisfied: typing-extensions>=4.2.0 in c:\users\vigne\appdata\local\packages\pythonsoftwarefoundation.python.3.8_qbz5n2kfra8p0\localcache\local-packages\python38\site-packages (from pydantic) (4.12.2)
+Using cached urllib3-2.2.3-py3-none-any.whl (126 kB)
+Installing collected packages: urllib3
+  Attempting uninstall: urllib3
+    Found existing installation: urllib3 1.26.16
+    Uninstalling urllib3-1.26.16:
+      Successfully uninstalled urllib3-1.26.16

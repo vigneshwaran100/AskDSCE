@@ -1,0 +1,380 @@
+version: "3.1"
+
+stories:
+  - story: greet and goodbye
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: greet and ask about college
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: college
+      - action: utter_college
+
+  - story: greet and ask about hostel rules
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hostel_rules
+      - action: utter_hostel_rules
+
+  - story: greet and ask about hostel fees
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hostel_fees
+      - action: utter_hostel_fees
+
+  - story: greet and ask about girls hostel strength
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: girls_hostel_strength
+      - action: utter_girls_hostel_strength
+
+  - story: greet and ask about washing machine
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: washing_machine
+      - action: utter_washing_machine
+
+  - story: greet and ask about hostel outing timing
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hostel_outing_timing
+      - action: utter_hostel_outing_timing
+
+  - story: greet and ask about outing rules
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: outing_rules
+      - action: utter_outing_rules
+
+  - story: greet and ask about hostel attendance
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hostel_attendance
+      - action: utter_hostel_attendance
+
+  - story: greet and ask about safety
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: safety
+      - action: utter_safety
+
+  - story: greet and ask about study time
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: study_time
+      - action: utter_study_time
+
+  - story: greet and ask about exam time outing
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: exam_time_outing
+      - action: utter_exam_time_outing
+
+  - story: greet and ask about CSE HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: cse_hod
+      - action: utter_cse_hod
+
+  - story: greet and ask about chancellor
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_chancellor
+      - action: utter_about_chancellor
+
+  - story: greet and ask about secretary
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_secretary
+      - action: utter_about_secretary
+
+  - story: greet and ask about director
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_director
+      - action: utter_about_director
+
+  - story: greet and ask about principal
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_principal
+      - action: utter_about_principal
+
+  - story: greet and ask about dean
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_dean
+      - action: utter_about_dean
+
+  - story: greet and ask about vice principal
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: vice_principal
+      - action: utter_vice_principal
+
+  - story: greet and ask about admin officer
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: admin_officer
+      - action: utter_admin_officer
+
+  - story: greet and ask about address
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: address
+      - action: utter_address
+
+  - story: greet and ask about AI & DS HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hod_ai_ds
+      - action: utter_hod_ai_ds
+
+  - story: greet and ask about BME HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hod_bme
+      - action: utter_hod_bme
+
+  - story: greet and ask about Civil HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hod_civil
+      - action: utter_hod_civil
+
+  - story: greet and ask about Cyber Security HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hod_cyber_security
+      - action: utter_hod_cyber_security
+
+  - story: greet and ask about ECE HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hod_ece
+      - action: utter_hod_ece
+
+  - story: greet and ask about EEE HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hod_eee
+      - action: utter_hod_eee
+
+  - story: greet and ask about Food Technology HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hod_ft
+      - action: utter_hod_ft
+
+  - story: greet and ask about Mechanical HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hod_mech
+      - action: utter_hod_mech
+
+  - story: greet and ask about Science & Humanities HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hod_snh
+      - action: utter_hod_snh
+
+  - story: greet and ask about MBA HOD
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hod_mba
+      - action: utter_hod_mba
+
+  - story: greet and ask about BC scholarship
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: scholarship_bc
+      - action: utter_bc_scholarship
+
+  - story: greet and ask about MBC scholarship
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: scholarship_mbc
+      - action: utter_mbc_scholarship
+
+  - story: greet and ask about First Graduate scholarship
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: scholarship_first_graduate
+      - action: utter_first_graduate_scholarship
+
+  - story: greet and ask about college overview
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_college
+      - action: utter_about_college
+
+  - story: greet and ask about hostel facilities
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_hostel
+      - action: utter_about_hostel
+
+  - story: greet and ask about hostel timings
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: hostel_timings
+      - action: utter_hostel_timings
+
+  - story: greet and ask about library
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_library
+      - action: utter_about_library
+
+  - story: greet and ask about sports
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_sports
+      - action: utter_about_sports
+
+  - story: greet and ask about transport
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_transport
+      - action: utter_about_transport
+
+  - story: greet and ask about NSS
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_nss
+      - action: utter_about_nss
+
+  - story: greet and ask about cafeteria
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_cafeteria
+      - action: utter_about_cafeteria
+
+  - story: greet and ask about vision and mission
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: vision_mission
+      - action: utter_vision_mission
+
+  - story: greet and ask about accreditation
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_accreditation
+      - action: utter_about_accreditation
+
+  - story: greet and ask about administration
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_administration
+      - action: utter_about_administration
+
+  - story: greet and ask about facilities
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: about_facilities
+      - action: utter_about_facilities
+
+  - story: greet and ask to view image gallery
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: view_image_gallery
+      - action: utter_view_image_gallery
+
+  - story: greet and ask to view video gallery
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: view_video_gallery
+      - action: utter_view_video_gallery
+
+  - story: scholarship for sc
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: scholarship_sc
+      - action: utter_scholarship_sc
+
+  - story: fallback story
+    steps:
+      - intent: nlu_fallback
+      - action: action_custom_fallback
+
+  - story: User asks about Honours in the same discipline
+    steps:
+      - intent: honours_same_discipline
+      - action: utter_honours_same_discipline
+
+  - story: User asks about Honours
+    steps:
+      - intent: honours
+      - action: utter_honours
+
+  - story: User asks about Minor
+    steps:
+      - intent: minor
+      - action: utter_minor
+
+  - story: User asks about general criteria
+    steps:
+      - intent: general_criteria
+      - action: utter_general_criteria
+
+  - story: User asks about online credits
+    steps:
+      - intent: online_credits
+      - action: utter_online_credits
+      
+  - story: course_inquiry
+    steps:
+      - intent: inquire_courses
+      - action: utter_course_list

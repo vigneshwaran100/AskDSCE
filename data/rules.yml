@@ -1,0 +1,300 @@
+version: "3.1"
+
+rules:
+  # Rule for greeting the user
+  - rule: Greet the user
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  # Rule for saying goodbye
+  - rule: Say goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Rule for handling bot challenges
+  - rule: Handle bot challenges
+    steps:
+      - intent: bot_challenge
+      - action: utter_iamabot
+
+  # Rule for providing college information
+  - rule: Provide college information
+    steps:
+      - intent: college
+      - action: utter_college
+
+  # Rule for providing CSE HOD information
+  - rule: Provide CSE HOD information
+    steps:
+      - intent: cse_hod
+      - action: utter_cse_hod
+
+  # Rule for providing CSE staff information
+  - rule: Provide CSE staff information
+    steps:
+      - intent: cse_staffs
+      - action: utter_cse_staffs
+
+  # Rule for providing hostel rules
+  - rule: Provide hostel rules
+    steps:
+      - intent: hostel_rules
+      - action: utter_hostel_rules
+
+  # Rule for providing hostel fees
+  - rule: Provide hostel fees
+    steps:
+      - intent: hostel_fees
+      - action: utter_hostel_fees
+
+  # Rule for providing girls' hostel strength
+  - rule: Provide girls' hostel strength
+    steps:
+      - intent: girls_hostel_strength
+      - action: utter_girls_hostel_strength
+
+  # Rule for providing washing machine information
+  - rule: Provide washing machine information
+    steps:
+      - intent: washing_machine
+      - action: utter_washing_machine
+
+  # Rule for providing hostel outing timings
+  - rule: Provide hostel outing timings
+    steps:
+      - intent: hostel_outing_timing
+      - action: utter_hostel_outing_timing
+
+  # Rule for providing outing rules
+  - rule: Provide outing rules
+    steps:
+      - intent: outing_rules
+      - action: utter_outing_rules
+
+  # Rule for providing hostel attendance information
+  - rule: Provide hostel attendance information
+    steps:
+      - intent: hostel_attendance
+      - action: utter_hostel_attendance
+
+  # Rule for providing safety information
+  - rule: Provide safety information
+    steps:
+      - intent: safety
+      - action: utter_safety
+
+  # Rule for providing study time information
+  - rule: Provide study time information
+    steps:
+      - intent: study_time
+      - action: utter_study_time
+
+  # Rule for providing exam time outing information
+  - rule: Provide exam time outing information
+    steps:
+      - intent: exam_time_outing
+      - action: utter_exam_time_outing
+
+  # Rule for providing address information
+  - rule: Provide address information
+    steps:
+      - intent: address
+      - action: utter_address
+
+  # Rule for providing HOD information for AI & DS
+  - rule: Provide HOD information for AI & DS
+    steps:
+      - intent: hod_ai_ds
+      - action: utter_hod_ai_ds
+
+  # Rule for providing HOD information for Biomedical Engineering
+  - rule: Provide HOD information for Biomedical Engineering
+    steps:
+      - intent: hod_bme
+      - action: utter_hod_bme
+
+  # Rule for providing HOD information for Civil Engineering
+  - rule: Provide HOD information for Civil Engineering
+    steps:
+      - intent: hod_civil
+      - action: utter_hod_civil
+
+  # Rule for providing HOD information for Cyber Security
+  - rule: Provide HOD information for Cyber Security
+    steps:
+      - intent: hod_cyber_security
+      - action: utter_hod_cyber_security
+
+  # Rule for providing HOD information for Electronics and Communication Engineering
+  - rule: Provide HOD information for ECE
+    steps:
+      - intent: hod_ece
+      - action: utter_hod_ece
+
+  # Rule for providing HOD information for Electrical and Electronics Engineering
+  - rule: Provide HOD information for EEE
+    steps:
+      - intent: hod_eee
+      - action: utter_hod_eee
+
+  # Rule for providing HOD information for Food Technology
+  - rule: Provide HOD information for Food Technology
+    steps:
+      - intent: hod_ft
+      - action: utter_hod_ft
+
+  # Rule for providing HOD information for Mechanical Engineering
+  - rule: Provide HOD information for Mechanical Engineering
+    steps:
+      - intent: hod_mech
+      - action: utter_hod_mech
+
+  # Rule for providing HOD information for Science and Humanities
+  - rule: Provide HOD information for Science and Humanities
+    steps:
+      - intent: hod_snh
+      - action: utter_hod_snh
+
+  # Rule for providing HOD information for MBA
+  - rule: Provide HOD information for MBA
+    steps:
+      - intent: hod_mba
+      - action: utter_hod_mba
+
+  # Rule for providing BC scholarship information
+  - rule: Provide BC scholarship information
+    steps:
+      - intent: scholarship_bc
+      - action: utter_bc_scholarship
+
+  # Rule for providing MBC scholarship information
+  - rule: Provide MBC scholarship information
+    steps:
+      - intent: scholarship_mbc
+      - action: utter_mbc_scholarship
+
+  # Rule for providing First Graduate scholarship information
+  - rule: Provide First Graduate scholarship information
+    steps:
+      - intent: scholarship_first_graduate
+      - action: utter_first_graduate_scholarship
+
+  # Rule for providing college overview
+  - rule: Provide college overview
+    steps:
+      - intent: about_college
+      - action: utter_about_college
+
+  # Rule for providing hostel information
+  - rule: Provide hostel information
+    steps:
+      - intent: about_hostel
+      - action: utter_about_hostel
+
+  # Rule for providing hostel timings
+  - rule: Provide hostel timings
+    steps:
+      - intent: hostel_timings
+      - action: utter_hostel_timings
+
+  # Rule for providing library information
+  - rule: Provide library information
+    steps:
+      - intent: about_library
+      - action: utter_about_library
+
+  # Rule for providing sports information
+  - rule: Provide sports information
+    steps:
+      - intent: about_sports
+      - action: utter_about_sports
+
+  # Rule for providing transport information
+  - rule: Provide transport information
+    steps:
+      - intent: about_transport
+      - action: utter_about_transport
+
+  # Rule for providing NSS information
+  - rule: Provide NSS information
+    steps:
+      - intent: about_nss
+      - action: utter_about_nss
+
+  # Rule for providing cafeteria information
+  - rule: Provide cafeteria information
+    steps:
+      - intent: about_cafeteria
+      - action: utter_about_cafeteria
+
+  # Rule for providing vision and mission information
+  - rule: Provide vision and mission information
+    steps:
+      - intent: vision_mission
+      - action: utter_vision_mission
+
+  # Rule for providing accreditation information
+  - rule: Provide accreditation information
+    steps:
+      - intent: about_accreditation
+      - action: utter_about_accreditation
+
+  # Rule for providing administration information
+  - rule: Provide administration information
+    steps:
+      - intent: about_administration
+      - action: utter_about_administration
+
+  # Rule for providing facilities information
+  - rule: Provide facilities information
+    steps:
+      - intent: about_facilities
+      - action: utter_about_facilities
+
+  # Rule for viewing image gallery
+  - rule: View image gallery
+    steps:
+      - intent: view_image_gallery
+      - action: utter_view_image_gallery
+
+  # Rule for viewing video gallery
+  - rule: View video gallery
+    steps:
+      - intent: view_video_gallery
+      - action: utter_view_video_gallery
+
+  # Rule for handling fallback
+  - rule: Handle fallback
+    steps:
+      - intent: nlu_fallback
+      - action: action_custom_fallback
+
+  - rule: Respond to Honours in the same discipline
+    steps:
+      - intent: honours_same_discipline
+      - action: utter_honours_same_discipline
+
+  - rule: Respond to Honours
+    steps:
+      - intent: honours
+      - action: utter_honours
+
+  - rule: Respond to Minor
+    steps:
+      - intent: minor
+      - action: utter_minor
+
+  - rule: Respond to General Criteria
+    steps:
+      - intent: general_criteria
+      - action: utter_general_criteria
+
+  - rule: Respond to Online Credits
+    steps:
+      - intent: online_credits
+      - action: utter_online_credits
+  
+ 
+     

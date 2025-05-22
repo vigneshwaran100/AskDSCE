@@ -1,0 +1,545 @@
+version: "3.1"
+
+intents:
+  - nlu_fallback
+  - some_unclear_intent
+  - clarify_intent
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - college
+  - cse_staffs
+  - hostel_rules
+  - hostel_fees
+  - girls_hostel_strength
+  - washing_machine
+  - hostel_outing_timing
+  - outing_rules
+  - hostel_attendance
+  - safety
+  - study_time
+  - exam_time_outing
+  - cse_hod
+  - about_chancellor
+  - about_secretary
+  - about_director
+  - about_principal
+  - about_dean
+  - vice_principal
+  - admin_officer
+  - address
+  - hod_ai_ds
+  - hod_bme
+  - hod_civil
+  - hod_cyber_security
+  - hod_ece
+  - hod_eee
+  - hod_ft
+  - hod_mech
+  - hod_snh
+  - hod_mba
+  - scholarship_bc
+  - scholarship_mbc
+  - scholarship_sc
+  - scholarship_first_graduate
+  - about_college
+  - about_hostel
+  - hostel_timings
+  - about_library
+  - about_sports
+  - about_transport
+  - about_nss
+  - about_cafeteria
+  - vision_mission
+  - about_accreditation
+  - about_administration
+  - about_facilities
+  - view_image_gallery
+  - view_video_gallery
+  - honours_same_discipline
+  - honours
+  - minor
+  - general_criteria
+  - online_credits
+  - inquire_courses
+
+
+
+responses:
+  utter_clarify_response:
+    - text: "Got it! Here’s the information you requested."
+
+  utter_about_chancellor:
+    - text: "Shri. A. Srinivasan is the Honourable Chancellor, Founder, and Chairman of Dhanalakshmi Srinivasan Groups."
+
+  utter_about_secretary:
+    - text: "Shri. P. Neelaraj is the Secretary of the DSCE institution."
+      image: "https://dsce.ac.in/wp-content/uploads/2022/02/Sec_photo-1594x2048.png"
+
+  utter_about_director:
+    - text: "Dr. N. Vinoth is the Director of the DSCE institution."
+      image: "https://dsce.ac.in/wp-content/uploads/2025/02/IMG-20250204-WA0017-Copy-1.jpg"
+
+  utter_about_principal:
+    - text: "Dr. C. Jegadheesan is the Principal of the DSCE institution."
+      image: "https://dsce.ac.in/wp-content/uploads/2022/07/WhatsApp-Image-2022-07-14-at-1.05.42-PM.jpeg"
+
+  utter_about_dean:
+    - text: "Dr. K. Baghirathi is the Dean Academic of the DSCE institution."
+
+  utter_vice_principal:
+    - text: "The Vice Principal of DSCE is Prof. G. Saranraj."
+
+  utter_admin_officer:
+    - text: "The Administrative Officer of DSCE is Ms. S. Yamini Priya."
+
+  utter_cse_staffs:
+    - text: |
+        <h4>Here is the list of staff members in the Computer Science and Engineering department:</h4>
+        <ul>
+          <li>Dr. B. Rajesh Kumar - Professor and Head</li>
+          <li>Mrs. R. Ramya - Assistant Professor</li>
+          <li>Mrs. R. Subalakshmi - Assistant Professor</li>
+          <li>Mrs. Nisha M. - Assistant Professor</li>
+          <li>Mrs. Sruthy K.V - Assistant Professor</li>
+          <li>Mrs. Shamna Parveen S. - Assistant Professor</li>
+          <li>Mrs. Dhanya Krishnan - Assistant Professor</li>
+          <li>Mrs. Ashwathy P.B - Assistant Professor</li>
+          <li>Mrs. Sowmiya M. - Assistant Professor</li>
+          <li>Mrs. Sincija C. - Assistant Professor</li>
+          <li>Mrs. Harsha N. - Assistant Professor</li>
+          <li>Mr. S. Parthiban - Assistant Professor</li>
+          <li>Mrs. P.V. Archana Mary - Lab Assistant</li>
+          <li>Ms. Varsha V. - Lab Assistant</li>
+        </ul>
+
+  utter_cse_hod:
+    - text: "Dr. B. Rajesh Kumar is the Professor and Head of the Department of Computer Science and Engineering."
+
+  utter_greet:
+    - text: "Hello! How can I assist you today?"
+
+  utter_cheer_up:
+    - text: "Here’s something to cheer you up:"
+      image: "https://i.imgur.com/nGF1K8f.jpg"
+
+  utter_did_that_help:
+    - text: "Was that helpful?"
+
+  utter_happy:
+    - text: "That’s great to hear! Let me know if you need anything else."
+
+  utter_goodbye:
+    - text: "Goodbye! Have a great day!"
+
+  utter_iamabot:
+    - text: "I am a bot, powered by Rasa."
+
+  utter_college:
+    - text: "Dhanalakshmi Srinivasan College of Engineering (Autonomous), Coimbatore."
+
+  utter_hostel_rules:
+    - text: |
+        <h4>The hostel rules are as follows:</h4>
+        <ul>
+          <li>A proper dress code is mandatory.</li>
+          <li>Ragging is strictly prohibited.</li>
+          <li>Study time is compulsory for all students from 6:00-7:00 PM and 8:30-10:00 PM.</li>
+          <li>Outings are not allowed during exam periods.</li>
+        </ul>
+
+  utter_hostel_fees:
+    - text: |
+        <p>The hostel fee is ₹75,000 for both odd and even semesters combined.</p>
+        <p>Students under the 7.5% government quota are exempted from paying hostel fees.</p>
+
+  utter_girls_hostel_strength:
+    - text: |
+        <h4>The total strength of the hostel is 387 students:</h4>
+        <ul>
+          <li>Final Year: 21</li>
+          <li>Third Year: 48</li>
+          <li>Second Year: 89</li>
+          <li>First Year: 180</li>
+          <li>MBA 2nd Year: 1</li>
+          <li>MBA 1st Year: 13</li>
+          <li>Pharmacy 1st Year: 35</li>
+        </ul>
+
+  utter_washing_machine:
+    - text: "Washing machines are available for use in the hostel."
+
+  utter_hostel_outing_timing:
+    - text: |
+        <h4>The hostel timings are as follows:</h4>
+        <ul>
+          <li>Out time (Weekdays): 8:45 AM</li>
+          <li>In time (Weekdays): 4:00-5:30 PM</li>
+          <li>Outing time: 5:30 AM to 6:00 PM</li>
+        </ul>
+        <p>Note: First-year students are not allowed outings.</p>
+
+  utter_outing_rules:
+    - text: |
+        <p>Outings are allowed between 5:30 AM and 6:00 PM.</p>
+        <p>However, first-year students are not permitted to leave the hostel.</p>
+
+  utter_hostel_attendance:
+    - text: "Hostel attendance is mandatory for all students."
+
+  utter_safety:
+    - text: |
+        <p>The hostel is safe and secure, with 24/7 CCTV surveillance to ensure the safety of all residents.</p>
+
+  utter_study_time:
+    - text: |
+        <p>Study time is mandatory for all students from 6:00-7:00 AM and 8:30-10:00 PM every day.</p>
+
+  utter_exam_time_outing:
+    - text: "Outings are strictly prohibited during exam periods."
+
+  utter_address:
+    - text: "The address of DSCE is NH-47, Palakkad Main Road (Near Nandhi Temple), Navakkarai (Po), Coimbatore, 641105."
+
+  utter_hod_ai_ds:
+    - text: "The Head of the Department of Artificial Intelligence and Data Science is Dr. P. Chandrasekar."
+
+  utter_hod_bme:
+    - text: "The Head of the Department of Biomedical Engineering is Dr. N. Rajalakshmi."
+
+  utter_hod_civil:
+    - text: "The Head of the Department of Civil Engineering is Dr. M. Karthikeyan."
+
+  utter_hod_cyber_security:
+    - text: "The Head of the Department of Cyber Security is Dr. A. T. Ravi."
+
+  utter_hod_ece:
+    - text: "The Head of the Department of Electronics and Communication Engineering is Dr. A. Kirthika."
+
+  utter_hod_eee:
+    - text: "The Head of the Department of Electrical and Electronics Engineering is Dr. P. Mukilan."
+
+  utter_hod_ft:
+    - text: "The Head of the Department of Food Technology is Dr. K. Nandagopal."
+
+  utter_hod_mech:
+    - text: "The Head of the Department of Mechanical Engineering is Dr. S. Sundarapandiyan."
+
+  utter_hod_snh:
+    - text: "The Head of the Department of Science and Humanities is Dr. K. Vetrivel Kumar."
+
+  utter_hod_mba:
+    - text: "The Head of the Department of MBA is Dr. V. Krishnaveni."
+
+  utter_bc_scholarship:
+    - text: |
+        <h4>BC Scholarship Eligibility:</h4>
+        <ul>
+          <li>Must belong to the Backward Classes (BC).</li>
+          <li>Must be a native of Tamil Nadu.</li>
+          <li>Must be pursuing UG/PG in ANNA UNIVERSITY.</li>
+          <li>Family income should not exceed the specified limit.</li>
+        </ul>
+        <h4>How to Apply:</h4>
+        <ol>
+          <li>Register your institution on the NSP portal.</li>
+          <li>Apply online and submit the required documents.</li>
+          <li>Applications are screened by the District Backward Classes and Minorities Welfare Officer.</li>
+        </ol>
+
+  utter_mbc_scholarship:
+    - text: |
+        <h4>MBC Scholarship Eligibility:</h4>
+        <ul>
+          <li>Must belong to the Most Backward Classes (MBC).</li>
+          <li>Must be a native of Tamil Nadu.</li>
+          <li>Must be pursuing UG/PG in ANNA UNIVERSITY.</li>
+          <li>Family income should not exceed the specified limit.</li>
+        </ul>
+        <h4>How to Apply:</h4>
+        <ol>
+          <li>Register your institution on the NSP portal.</li>
+          <li>Apply online and submit the required documents.</li>
+          <li>Applications are screened by the District Backward Classes and Minorities Welfare Officer.</li>
+        </ol>
+
+  utter_scholarship_sc:
+    - text: |
+        <h4>SC Scholarship Eligibility:</h4>
+        <ul>
+          <li>Rs. 50,000/- per annum for every year of study.</li>
+          <li>Must be a native of Tamil Nadu.</li>
+          <li>Must belong to the Most Backward Classes (SC).</li>
+          <li>Must be pursuing UG/PG in ANNA UNIVERSITY.</li>
+          <li>Family income should not exceed the specified limit.</li>
+          <li>Note: Students are eligible to apply for only one scholarship.</li>
+        </ul>
+        <h4>How to Apply:</h4>
+        <ol>
+          <li>Register your institution on the NSP portal.</li>
+          <li>Apply online and submit the required documents.</li>
+          <li>Applications are screened by the District Backward Classes and Minorities Welfare Officer.</li>
+        </ol>
+
+  utter_first_graduate_scholarship:
+    - text: |
+        <h4>First Graduate Scholarship Eligibility:</h4>
+        <ul>
+          <li>Must be a resident of Tamil Nadu.</li>
+          <li>No other graduates in the family, including siblings.</li>
+          <li>Should not have received the certificate before.</li>
+        </ul>
+        <h4>Benefits:</h4>
+        <ul>
+          <li>Tuition fee discounts and scholarships in Tamil Nadu colleges.</li>
+          <li>Helps students gain specialized knowledge and skills.</li>
+          <li>Increases earning potential.</li>
+        </ul>
+        <h4>How to Apply:</h4>
+        <ol>
+          <li>The certificate is issued by the Tahsildar of the Income Tax Department in Tamil Nadu.</li>
+          <li>Application status can be checked on the e-Sevai site.</li>
+        </ol>
+
+  utter_default:
+    - text: "I'm sorry, I didn't understand that. Could you please rephrase?"
+
+  utter_ask_rephrase:
+    - text: "I'm sorry, I didn't understand that. Could you rephrase your question?"
+
+  utter_ask_reconfirm:
+    - text: "Did you mean: {parsed_message}?"
+
+  utter_about_college:
+    - text: |
+        <p>DSCE is located in a serene 19-acre campus along the Western Ghats. It is accredited by NAAC with an A+ grade and offers transformative education with a focus on innovation and collaboration. The college is administrated by Shri. P. Neelaraj (Secretary) and Dr. N. Vinoth (Director).</p>
+
+  utter_about_hostel:
+    - text: |
+        <h4>The college has separate hostels for boys and girls with modern amenities, including:</h4>
+        <ul>
+          <li>Well-furnished rooms</li>
+          <li>Fitness gym</li>
+          <li>Reading room</li>
+          <li>Wi-Fi enabled campus</li>
+          <li>Uninterrupted power and water supply</li>
+          <li>Hygienic vegetarian and non-vegetarian food.</li>
+        </ul>
+
+  utter_hostel_timings:
+    - text: |
+        <h4>Hostel dining timings:</h4>
+        <ul>
+          <li>Breakfast: 7:15 AM to 8:30 AM (9:15 AM on holidays)</li>
+          <li>Lunch: 12:15 PM to 1:45 PM (2:00 PM on holidays)</li>
+          <li>Tea & Snacks: 5:00 PM to 5:45 PM</li>
+          <li>Dinner: 7:00 PM to 8:30 PM</li>
+          <li>Study Hours: 6:00 PM to 7:00 PM and 9:00 PM to 10:00 PM.</li>
+        </ul>
+
+  utter_about_library:
+    - text: |
+        <h4>The Central Library at DSCE has over 28,000 books, e-resources, and journals. Services include:</h4>
+        <ul>
+          <li>Book circulation</li>
+          <li>Web OPAC</li>
+          <li>Digital library access</li>
+          <li>Reprographic services</li>
+        </ul>
+        <p>Library timings: 8:30 AM to 6:00 PM (working days), 9:00 AM to 5:00 PM (holidays).</p>
+
+  utter_about_sports:
+    - text: |
+        <h4>DSCE offers excellent sports facilities, including:</h4>
+        <ul>
+          <li>Indoor games: Chess, Carrom, Table Tennis</li>
+          <li>Outdoor games: Basketball, Cricket, Volleyball, Football</li>
+        </ul>
+        <p>The college has achieved several awards in sports competitions.</p>
+
+  utter_about_transport:
+    - text: |
+        <p>DSCE provides transport facilities with multiple bus routes covering areas like Palakkad, Ottapalam, and Coimbatore. For detailed bus routes, visit the college website.</p>
+
+  utter_about_nss:
+    - text: |
+        <h4>The NSS unit at DSCE focuses on community service with activities like:</h4>
+        <ul>
+          <li>Blood donation camps</li>
+          <li>Swachh Bharat initiatives</li>
+          <li>Health and hygiene awareness programs</li>
+        </ul>
+
+  utter_about_cafeteria:
+    - text: |
+        <p>The campus cafeteria serves affordable and hygienic food. Timings: 8:00 AM – 6:00 PM.</p>
+
+  utter_vision_mission:
+    - text: |
+        <h4>Vision:</h4>
+        <p>To instill discipline and promote value-based education, making students technologically superior and ethically strong.</p>
+        <h3>Mission:</h3>
+        <p>To provide quality education, foster innovation, and prepare students to face global challenges.</p>
+
+  utter_about_accreditation:
+    - text: |
+        <p>DSCE is accredited by NAAC with an A+ grade (3.42/4). Eligible courses are provisionally accredited by NBA.</p>
+
+  utter_about_administration:
+    - text: |
+        <h4>The college is led by:</h4>
+        <ul>
+          <li>Secretary: Shri. P. Neelaraj</li>
+          <li>Director: Dr. N. Vinoth</li>
+          <li>Principal: Dr. C. Jegadheesan</li>
+        </ul>
+
+  utter_about_facilities:
+    - text: |
+        <h4>DSCE offers state-of-the-art facilities, including:</h4>
+        <ul>
+          <li>Modern classrooms and labs</li>
+          <li>Hostels with Wi-Fi</li>
+          <li>Library with e-resources</li>
+          <li>Sports and fitness amenities</li>
+          <li>Cafeteria and transport services</li>
+        </ul>
+
+  utter_view_image_gallery:
+    - text: "Here is the link to the Image Gallery: https://dsce.ac.in/gallery/"
+
+  utter_view_video_gallery:
+    - text: "Here is the link to the Video Gallery: https://dsce.ac.in/video-gallery/"
+
+  utter_honours_same_discipline:
+    - text: 
+        <h4>B.E./B.Tech. Honours (Specialization in Same Discipline)</h4>
+        <p><strong>Eligibility:</strong></p>
+        <ul>
+          <li>Must earn minimum 18 additional credits from specified Professional Electives of the same programme</li>
+          <li>Must pass all courses in first attempt</li>
+          <li>Minimum CGPA of 7.50 required</li>
+          <li>Can register from Semester V onwards if CGPA ≥7.50 until Semester III</li>
+        </ul>
+        
+        <p><strong>How to Apply:</strong></p>
+        <ul>
+          <li>Register for additional courses from Semester V onwards</li>
+          <li>Complete minimum 18 credits from one vertical/specialization group</li>
+          <li>Maintain first attempt passes in all courses</li>
+        </ul>
+        
+        <p><strong>Additional Information:</strong></p>
+        <ul>
+          <li>Degree will mention "Honours" with specialization</li>
+          <li>If opting out, additional courses count as Professional Electives</li>
+          <li>For First Class with Distinction - CGPA ≥8.50 required</li>
+          <li>Max duration - 5 years (Regular), 6 years (Sandwich), 4 years (Lateral Entry)</li>
+        </ul>
+      
+
+  utter_honours:
+    - text: 
+        <h4>B.E./B.Tech. Honours</h4>
+        <p><strong>Eligibility:</strong></p>
+        <ul>
+          <li>Must earn minimum 18 additional credits from multiple verticals of same programme</li>
+          <li>Must pass all courses in first attempt</li>
+          <li>Minimum CGPA of 7.50 required</li>
+          <li>Can register from Semester V onwards if CGPA ≥7.50 until Semester III</li>
+        </ul>
+        
+        <p><strong>How to Apply:</strong></p>
+        <ul>
+          <li>Register for additional courses from Semester V onwards</li>
+          <li>Complete minimum 18 credits across multiple verticals</li>
+          <li>Maintain first attempt passes in all courses</li>
+        </ul>
+        
+        <p><strong>Additional Information:</strong></p>
+        <ul>
+          <li>Degree will mention "Honours" without specific specialization</li>
+          <li>If opting out, additional courses count as Professional Electives</li>
+          <li>For First Class with Distinction - CGPA ≥8.50 required</li>
+          <li>Max 6 credits can be earned through SWAYAM online platform</li>
+        </ul>
+
+  utter_minor:
+    - text: 
+        <h4>B.E./B.Tech. Minor in Other Specialization</h4>
+        <p><strong>Eligibility:</strong></p>
+        <ul>
+          <li>Must earn minimum 18 credits from any vertical of other B.E./B.Tech programmes</li>
+          <li>Minimum CGPA of 7.50 until Semester III to register from Semester V</li>
+          <li>Available verticals - Fintech, Entrepreneurship, Public Administration, Business Data Analytics, Environment</li>
+        </ul>
+        
+        <p><strong>How to Apply:</strong></p>
+        <ul>
+          <li>Register for courses from other specializations from Semester V</li>
+          <li>Max 6 credits can be through SWAYAM (approved by Centre for Academic Courses)</li>
+          <li>Complete minimum 18 credits in chosen vertical</li>
+        </ul>
+        
+        <p><strong>Additional Information:</strong></p>
+        <ul>
+          <li>Degree will mention "Minor in [Specialization]"</li>
+          <li>If opting out, additional courses count as Open Electives</li>
+          <li>For First Class - CGPA ≥6.50 required</li>
+          <li>Optional program - can discontinue anytime</li>
+        </ul>
+
+  utter_general_criteria:
+    - text: "Students can register for Honours or Minor courses from the 5th semester onwards, provided they have at least a 7.50 CGPA up to the 3rd semester and have cleared all previous courses in the first attempt."
+
+  utter_online_credits:
+    - text: "A maximum of 6 out of the required 18 credits for Honours or Minor can be earned through online courses via the SWAYAM platform, subject to approval by the Centre for Academic Courses."
+
+  utter_course_list:
+    - text: |
+          <h3>Programmes Offered (Affiliated to Anna University)</h3>
+          <h4>Undergraduate Programmes (UG):</h4>
+          <ol>
+            <li>B.Tech Artificial Intelligence and Data Science (AI & DS)</li>
+            <li>B.E. Agricultural Engineering</li>
+            <li>B.E. Biomedical Engineering</li>
+            <li>B.E. Civil Engineering</li>
+            <li>B.E. Computer Science and Engineering (CSE)</li>
+            <li>B.E. Electronics and Communication Engineering (ECE)</li>
+            <li>B.E. Electrical and Electronics Engineering (EEE)</li>
+            <li>B.Tech. Food Technology</li>
+            <li>B.E. Mechanical Engineering (MECH)</li>
+          </ol>
+          
+          <h4>Postgraduate Programmes (PG):</h4>
+          <ol>
+            <li>Master of Business Administration (MBA)</li>
+          </ol>
+        
+
+
+actions:
+  - action_default_fallback
+  - action_two_stage_fallback
+  - action_use_query_slot
+  - action_custom_fallback
+
+
+slots:
+  user_query:
+    type: text
+    mappings:
+      - type: from_text
+  fallback_count:
+    type: float
+    initial_value: 0
+    mappings:
+      - type: custom
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

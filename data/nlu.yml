@@ -1,0 +1,665 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - hey
+      - hello
+      - hi
+      - hello there
+      - good morning
+      - good evening
+      - moin
+      - hey there
+      - let's go
+      - hey dude
+      - goodmorning
+      - goodevening
+      - good afternoon
+      - hiya
+      - howdy
+      - greetings
+      - what's up?
+      - yo
+      - hi there
+      - good day
+
+  - intent: goodbye
+    examples: |
+      - cu
+      - good by
+      - cee you later
+      - good night
+      - bye
+      - goodbye
+      - have a nice day
+      - see you around
+      - bye bye
+      - see you later
+      - take care
+      - catch you later
+      - farewell
+      - until next time
+      - bye for now
+
+  - intent: affirm
+    examples: |
+      - yes
+      - y
+      - indeed
+      - of course
+      - that sounds good
+      - correct
+      - sure
+      - absolutely
+      - definitely
+      - agreed
+      - yep
+      - yeah
+      - okay
+      - alright
+      - roger that
+
+  - intent: deny
+    examples: |
+      - no
+      - n
+      - never
+      - I don't think so
+      - don't like that
+      - no way
+      - not really
+      - nope
+      - nah
+      - negative
+      - not at all
+      - absolutely not
+      - no thanks
+      - no chance
+      - I disagree
+
+  - intent: mood_great
+    examples: |
+      - perfect
+      - great
+      - amazing
+      - feeling like a king
+      - wonderful
+      - I am feeling very good
+      - I am great
+      - I am amazing
+      - I am going to save the world
+      - super stoked
+      - extremely good
+      - so so perfect
+      - so good
+      - so perfect
+      - fantastic
+      - awesome
+      - fabulous
+      - terrific
+      - brilliant
+
+  - intent: mood_unhappy
+    examples: |
+      - my day was horrible
+      - I am sad
+      - I don't feel very well
+      - I am disappointed
+      - super sad
+      - I'm so sad
+      - sad
+      - very sad
+      - unhappy
+      - not good
+      - not very good
+      - extremely sad
+      - so saad
+      - so sad
+      - feeling down
+      - miserable
+      - depressed
+      - heartbroken
+      - gloomy
+
+  - intent: bot_challenge
+    examples: |
+      - are you a bot?
+      - are you a human?
+      - am I talking to a bot?
+      - am I talking to a human?
+      - is this a bot?
+      - is this a human?
+      - are you real?
+      - are you a robot?
+      - are you automated?
+      - are you AI?
+
+  - intent: college
+    examples: |
+      - DSCE
+      - what is the full form of dsce?
+      - dsce mean?
+      - where the dsce is located?
+      - Dhanalakshmi Srinivasan College of Engineering
+      - Tell me about DSCE
+      - Where is DSCE situated?
+      - What does DSCE stand for?
+      - DSCE location
+      - DSCE address
+      - DSCE info
+      - DSCE details
+
+  - intent: cse_hod
+    examples: |
+      - who is hod of cse department?
+      - Computer Science and Engineering HOD
+      - who is the head of the department of CSE?
+      - CSE HOD
+      - head of CSE
+      - CSE department head
+      - who leads CSE?
+      - CSE department leader
+
+  - intent: cse_staffs
+    examples: |
+      - who are the staffs in cse?
+      - cse staffs name
+      - department of computer science and engineering staffs members name list
+      - List the CSE staffs
+      - CSE faculty members
+      - CSE teaching staff
+      - CSE professors
+      - CSE lecturers
+
+  - intent: hostel_rules
+    examples: |
+      - What are the hostel rules?
+      - Tell me the rules for the hostel.
+      - Can you list the hostel rules?
+      - Are there specific guidelines for hostel residents?
+      - What rules should we follow in the hostel?
+      - Hostel regulations
+      - Hostel policies
+      - Hostel guidelines
+      - Rules for staying in the hostel
+
+  - intent: hostel_fees
+    examples: |
+      - What is the hostel fee?
+      - How much does the hostel charge per semester?
+      - What are the charges for odd and even semesters?
+      - Are there hostel fees for government quota students?
+      - Can you tell me the hostel fee details?
+      - Hostel cost
+      - Hostel charges
+      - Hostel payment
+      - Hostel fee structure
+
+  - intent: girls_hostel_strength
+    examples: |
+      - What is the total strength of the hostel?
+      - How many students are there in the hostel?
+      - How many students are in the first year?
+      - Can you tell me the strength of all years in the hostel?
+      - What is the strength of final-year students?
+      - Hostel capacity
+      - Number of students in the hostel
+      - Hostel population
+      - Hostel student count
+
+  - intent: washing_machine
+    examples: |
+      - Is a washing machine available in the hostel?
+      - Are there washing facilities in the hostel?
+      - Can we use a washing machine in the hostel?
+      - Does the hostel have washing machines?
+      - Is laundry supported in the hostel?
+      - Laundry facilities
+      - Washing machine in hostel
+      - Hostel laundry services
+      - Laundry options in hostel
+
+  - intent: hostel_outing_timing
+    examples: |
+      - What is the hostel in-time on weekdays?
+      - Can you tell me the out-time for the hostel?
+      - When can we leave the hostel?
+      - What is the weekday schedule for going out and returning?
+      - Hostel timings, please.
+      - outing timing
+      - Hostel curfew timings
+      - Hostel entry and exit times
+      - Hostel daily routine
+
+  - intent: outing_rules
+    examples: |
+      - What is the outing time for hostel students?
+      - Are first-year students allowed outings?
+      - What are the rules for outings?
+      - Can first-year students go out?
+      - When can students go out of the hostel?
+      - Outing regulations
+      - Outing policies
+      - Hostel outing guidelines
+      - Rules for going out
+
+  - intent: hostel_attendance
+    examples: |
+      - Is hostel attendance mandatory?
+      - Do students need to mark attendance in the hostel?
+      - Are there rules for hostel attendance?
+      - Is attendance compulsory in the hostel?
+      - Do we have to be present at specific times in the hostel?
+      - Hostel attendance policy
+      - Attendance rules in hostel
+      - Mandatory hostel attendance
+      - Hostel presence requirements
+
+  - intent: safety
+    examples: |
+      - Is the hostel safe and secure?
+      - What safety measures does the hostel have?
+      - Is the hostel under CCTV surveillance?
+      - How secure is the hostel for students?
+      - Does the hostel have surveillance?
+      - Hostel security
+      - Safety in hostel
+      - Hostel safety measures
+      - Hostel surveillance system
+
+  - intent: study_time
+    examples: |
+      - When is study time in the hostel?
+      - What are the mandatory study hours?
+      - Are there specific study timings for all years?
+      - What is the study schedule in the hostel?
+      - Study time details, please.
+      - Hostel study hours
+      - Study schedule in hostel
+      - Mandatory study timings
+      - Hostel academic schedule
+
+  - intent: exam_time_outing
+    examples: |
+      - Are outings allowed during exam time?
+      - Can students leave the hostel during exams?
+      - Are there restrictions on outings during exams?
+      - Is outing permitted during examination periods?
+      - What are the rules for exam time outings?
+      - Outing rules during exams
+      - Exam time outing policy
+      - Outing restrictions during exams
+      - Exam period outing guidelines
+
+  - intent: about_chancellor
+    examples: |
+      - Who is Shri. A. Srinivasan?
+      - Tell me about Shri. A. Srinivasan.
+      - Who is the chancellor of DSCE?
+      - Tell me about the founder of DSCE.
+      - Who is the chairman of DSCE?
+      - Who founded DSCE?
+      - Chairman of DSCE
+      - Founder of DSCE
+      - DSCE chancellor info
+      - DSCE founder details
+
+  - intent: about_secretary
+    examples: |
+      - Who is the Secretary of the institution?
+      - Tell me about Shri. P. Neelaraj.
+      - Who is Shri. P. Neelaraj?
+      - Secretary of DSCE
+      - DSCE secretary info
+      - Details about the secretary
+      - Who manages DSCE administration?
+
+  - intent: about_director
+    examples: |
+      - Who is the Director?
+      - Tell me about Dr. N. Vinoth.
+      - Who is Dr. N. Vinoth?
+      - Director of DSCE
+      - DSCE director info
+      - Details about the director
+      - Who leads DSCE?
+
+  - intent: about_principal
+    examples: |
+      - Who is the Principal of the college?
+      - Tell me about Dr. C. Jegadheesan.
+      - Who is Dr. C. Jegadheesan?
+      - Principal of DSCE
+      - DSCE principal info
+      - Details about the principal
+      - Who heads DSCE?
+
+  - intent: about_dean
+    examples: |
+      - Who is the Dean Academic?
+      - Tell me about Dr. K. Baghirathi.
+      - Who is Dr. K. Baghirathi?
+      - Dean of DSCE
+      - DSCE dean info
+      - Details about the dean
+      - Who manages academics at DSCE?
+
+  - intent: vice_principal
+    examples: |
+      - Who is the vice principal of DSCE?
+      - Tell me about the vice principal of the college.
+      - Who assists the principal at DSCE?
+      - VP of DSCE
+      - DSCE vice principal info
+      - Details about the vice principal
+      - Who supports the principal?
+
+  - intent: admin_officer
+    examples: |
+      - Who is the administrative officer at DSCE?
+      - Tell me about the AO of the college.
+      - Who manages administration at DSCE?
+      - DSCE admin officer info
+      - Details about the admin officer
+      - Who handles DSCE administration?
+
+  - intent: address
+    examples: |
+      - what is the address of DSCE
+      - Address of DSCE
+      - where the college is located
+      - DSCE place or location of DSCE?
+      - DSCE location details
+      - Where is DSCE situated?
+      - DSCE campus address
+      - DSCE full address
+
+  - intent: hod_ai_ds
+    examples: |
+      - Who is the HOD of AI & DS?
+      - Tell me about the head of AI & DS department.
+      - Who manages the AI & DS department?
+      - AI & DS department head
+      - HOD of Artificial Intelligence and Data Science
+      - Who leads AI & DS?
+
+  - intent: hod_bme
+    examples: |
+      - Who is the HOD of Biomedical Engineering?
+      - Tell me about the head of BME department.
+      - Who is leading the BME department?
+      - BME department head
+      - HOD of Biomedical Engineering
+      - Who manages BME?
+
+  - intent: hod_civil
+    examples: |
+      - Who is the HOD of Civil Engineering?
+      - Tell me about the head of Civil department.
+      - Who manages the Civil Engineering department?
+      - Civil department head
+      - HOD of Civil Engineering
+      - Who leads Civil Engineering?
+
+  - intent: hod_cyber_security
+    examples: |
+      - Who is the HOD of Cyber Security?
+      - Tell me about the head of Cyber Security department.
+      - Who is leading the Cyber Security department?
+      - Cyber Security department head
+      - HOD of Cyber Security
+      - Who manages Cyber Security?
+
+  - intent: hod_ece
+    examples: |
+      - Who is the HOD of ECE?
+      - Tell me about the head of ECE department.
+      - Who leads the Electronics and Communication department?
+      - ECE department head
+      - HOD of Electronics and Communication Engineering
+      - Who manages ECE?
+
+  - intent: hod_eee
+    examples: |
+      - Who is the HOD of EEE?
+      - Tell me about the head of Electrical and Electronics department.
+      - Who leads the EEE department?
+      - EEE department head
+      - HOD of Electrical and Electronics Engineering
+      - Who manages EEE?
+
+  - intent: hod_ft
+    examples: |
+      - Who is the HOD of Food Technology?
+      - Tell me about the head of FT department.
+      - Who is leading the Food Technology department?
+      - FT department head
+      - HOD of Food Technology
+      - Who manages Food Technology?
+
+  - intent: hod_mech
+    examples: |
+      - Who is the HOD of Mechanical Engineering?
+      - Tell me about the head of Mech department.
+      - Who is managing the Mechanical department?
+      - Mech department head
+      - HOD of Mechanical Engineering
+      - Who leads Mechanical Engineering?
+
+  - intent: hod_snh
+    examples: |
+      - Who is the HOD of Science & Humanities?
+      - Tell me about the head of S&H department.
+      - Who is leading the Science & Humanities department?
+      - S&H department head
+      - HOD of Science and Humanities
+      - Who manages Science & Humanities?
+
+  - intent: hod_mba
+    examples: |
+      - Who is the HOD of MBA?
+      - Tell me about the head of the MBA department.
+      - Who manages the MBA program?
+      - MBA department head
+      - HOD of MBA
+      - Who leads MBA?
+
+  - intent: scholarship_bc
+    examples: |
+      - What is the eligibility for BC scholarship?
+      - How can I apply for BC scholarship?
+      - Tell me the details about BC scholarship.
+      - What documents are required for BC scholarship?
+      - Who can apply for BC category scholarship?
+      - BC scholarship criteria
+      - BC scholarship application process
+      - BC scholarship requirements
+      - BC scholarship details
+
+  - intent: scholarship_mbc
+    examples: |
+      - What is the eligibility for MBC scholarship?
+      - How can I apply for MBC scholarship?
+      - Provide information about MBC scholarship.
+      - What are the income criteria for MBC scholarships?
+      - Is there a reservation quota for MBC scholarships?
+      - MBC scholarship criteria
+      - MBC scholarship application process
+      - MBC scholarship requirements
+      - MBC scholarship details
+
+  - intent: scholarship_sc
+    examples: |
+      - What is the eligibility for SC scholarship?
+      - How can I apply for SC scholarship?
+      - Provide information about SC scholarship.
+      - What are the income criteria for SC scholarships?
+      - Is there a reservation quota for SC scholarships?
+      - SC scholarship criteria
+      - SC scholarship application process
+      - SC scholarship requirements
+      - SC scholarship details
+
+  - intent: scholarship_first_graduate
+    examples: |
+      - What is the eligibility for the First Graduate scholarship?
+      - How to apply for the First Graduate scholarship?
+      - Give me details about the First Graduate scholarship.
+      - Who issues the First Graduate certificate?
+      - Can I check my First Graduate scholarship application status online?
+      - First Graduate scholarship criteria
+      - First Graduate scholarship application process
+      - First Graduate scholarship requirements
+      - First Graduate scholarship details
+
+  - intent: about_college
+    examples: |
+      - Tell me about DSCE
+      - What is DSCE?
+      - Can you give me an overview of the college?
+      - Describe DSCE
+
+  - intent: about_hostel
+    examples: |
+      - Tell me about the hostel
+      - What are the hostel facilities?
+      - Can you provide hostel details?
+      - Hostel information
+
+  - intent: hostel_timings
+    examples: |
+      - What are the hostel timings?
+      - When is breakfast served?
+      - What are the dining timings?
+      - Hostel meal timings
+
+  - intent: about_library
+    examples: |
+      - Tell me about the library
+      - What are the library facilities?
+      - Library timings
+      - Can I borrow books from the library?
+
+  - intent: about_sports
+    examples: |
+      - What sports facilities are available?
+      - Tell me about sports at DSCE
+      - Are there any sports achievements?
+      - Sports information
+
+  - intent: about_transport
+    examples: |
+      - What are the transport facilities?
+      - Tell me about the bus routes
+      - Transport information
+      - Bus timings
+
+  - intent: about_nss
+    examples: |
+      - What is NSS?
+      - Tell me about NSS activities
+      - NSS information
+      - What does NSS do?
+
+  - intent: about_cafeteria
+    examples: |
+      - Tell me about the cafeteria
+      - What are the canteen timings?
+      - Cafeteria information
+      - Is there a canteen on campus?
+
+  - intent: vision_mission
+    examples: |
+      - What is the vision of DSCE?
+      - What is the mission of DSCE?
+      - Tell me about the college's vision and mission
+      - Vision and mission of DSCE
+
+  - intent: about_accreditation
+    examples: |
+      - Is DSCE accredited?
+      - What is the NAAC rating of DSCE?
+      - Accreditation details
+      - NBA accreditation
+
+  - intent: about_administration
+    examples: |
+      - Who is the leads of DSCE?
+      - Tell me about the leads
+      - Who is the leads of institusion?
+      - Administration details
+
+  - intent: about_facilities
+    examples: |
+      - What facilities are available at DSCE?
+      - Tell me about the college facilities
+      - Campus facilities
+      - Infrastructure details
+
+  - intent: view_image_gallery
+    examples: |
+      - Can I see the image gallery?
+      - Show me the photos
+      - Open the image gallery
+      - I want to see the pictures
+      - Image gallery link
+
+  - intent: view_video_gallery
+    examples: |
+      - Can I see the video gallery?
+      - Show me the videos
+      - Open the video gallery
+      - I want to watch the videos
+      - Video gallery link
+
+  - intent: honours_same_discipline
+    examples: |
+      - What are the requirements for B.E./B.Tech. Honours (specialisation in the same discipline)?
+      - Tell me the eligibility criteria for B.E./B.Tech. Honours in the same discipline.
+      - How can I qualify for B.E./B.Tech. Honours in my major?
+      - What are the conditions to get Honours in the same field?
+      - Is there a credit requirement for B.E./B.Tech. Honours in the same discipline?
+      - honors degree specialisation in same vertical
+
+  - intent: honours
+    examples: |
+      - What is required for B.E./B.Tech. Honours?
+      - How do I get a B.E./B.Tech. Honours degree?
+      - What are the conditions for earning B.E./B.Tech. Honours?
+      - Can I take Honours courses in multiple verticals?
+      - What is the benefit of taking a B.E./B.Tech. Honours degree?
+      - normal honors degree
+
+  - intent: minor
+    examples: |
+      - How can I earn a B.E./B.Tech. minor in another specialization?
+      - What are the requirements for B.E./B.Tech. minor degree?
+      - Tell me about B.E./B.Tech. minor degree eligibility.
+      - Can I choose any specialization for my minor?
+      - What verticals are available for a minor degree?
+
+  - intent: general_criteria
+    examples: |
+      - What are the general criteria for opting for honours or minor?
+      - What is the minimum CGPA required for Honours or Minor?
+      - From which semester can I register for these additional courses?
+      - Can I switch from Honours to a regular degree later?
+      - What happens if I fail a course while pursuing Honours or Minor?
+
+  - intent: online_credits
+    examples: |
+      - How many online credits can be earned for Honours or Minor?
+      - Can I complete Honours courses using SWAYAM?
+      - What is the maximum number of online credits allowed?
+      - Are SWAYAM courses mandatory for Honours or Minor?
+      - How do I get approval for online courses?
+
+  - intent: inquire_courses
+    examples: |
+      - What courses are offered at DSCE?
+      - List the UG and PG programs available.
+      - Tell me about the undergraduate courses.
+      - What postgraduate programs do you offer?
+      - Show me the list of B.Tech and BE courses.
+      - Courses in DSCE

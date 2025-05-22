@@ -1,0 +1,16 @@
+{
+  "site_config": {
+    "host": "0.0.0.0",
+    "port": 1338,
+    "debug": false,
+    "ssl": {
+      "enabled": false,
+      "auto_generate": true
+    }
+  },
+  "rasa_server_url": "http://localhost:5005/webhooks/rest/webhook",
+  "rasa_token": "your-rasa-token",
+  "proxy": {
+    "enable": false
+  }
+}

@@ -1,0 +1,50 @@
+Girls hostel
+Total strength=387
+Final year=21
+Third Year=48   openssl req -x509 -newkey rsa:4096 -nodes -out cert.pem -keyout key.pem -days 365 -subj '/CN=localhost'
+Second Year=89
+First Year=180
+MBA 2nd Year=1
+MBA First Year=13
+Pharmacy 1st Year=35 
+Hostel fees odd sem & Even sem=75,000
+Govt Quota(7.5%) No hostel fee
+washing machine is available
+Hostel Out time is 8:45am(week days)
+Hostel in time is 4:00-5:30pm(week days)
+Outing time: 5:30am-6:00pm
+First year have no outing
+Hostel attendence is manidatory
+you will be under te CCTV surveillance 
+Safe and Secure 
+Hostel Rules:
+1) proper dress code
+2) no ragging
+3) study time is compalsory all years(6:00-7:00pm & 8:30-10:00pm)
+4) Exam time no outing
+Food Menu
+Days       Morning(7-8:30)         Afternoon(12:30-2:15)               Night(7-8:30)                  Snacks(Evening)
+                                                                                                      
+Monday     Dosa,sambar,chutney     satham,sambar,poriyal,kootu,        Idly,sambar,chutney             Tea,sundal           
+           coffee                  rasam,curd,appalam
+
+Tuesday    Pongal,sambar,chutney,  satham,puli kulambu,poriyal,        Chapathi,kurma,curd rice        Tea,thatta pairu
+           vadai,coffee             kootu,rasam,curd,appalam
+
+Wednesday  Idly,sambar,chutney,     satham,sambar,poriyal,kootu,        veg biriyani,kurma,curd rice   Tea,pachai pairu
+           kesari,coffee            chicken curry,rasam,appalam,
+                                   curd
+
+Thursday   semiya,chutney,puttu,   satham,puli kulambu,poriyal,         Dosa,sambar,chutney             Tea,bonda     
+           kurma,sugar,banana      kootu,rasam,curd,appalam
+           coffee
+
+Friday     bread,omblet,Jam,       satham,sambar,poriyal,kootu,         parotta,chicken & veg kurma,    Tea,cake
+           banana,kurma,coffee     rasam,curd,appalam,paruppu payasam   curd rice
+
+Saturday   Idly,sambar,chutney,    satham,egg curry,poriyal,egg,        Chapathi,kurma,curd rice        Tea,sundal
+           vadai,coffee            rasam,curd,appalam
+
+Sunday     poori,kurma,pongal,    Biriyani,veg biriyani,onion rytha,    variety rice(2),potato fry      Tea,pachai pairu
+           chutney,coffee         chicken curry,ice cream,satham,rasam
+    
